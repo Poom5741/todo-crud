@@ -1,0 +1,40 @@
+# OS / Editor
+.DS_Store
+.idea/
+.vscode/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnp-debug.log*
+.pnpm-debug.log*
+
+# Env
+.env*
+!.env.example
+
+# Node / Next.js
+node_modules/
+.pnp/
+.pnp.*
+.next/
+out/
+build/
+dist/
+next-env.d.ts
+*.tsbuildinfo
+.vercel/
+coverage/
+
+# Go
+todo-app/go-api-backend/bin/
+todo-app/go-api-backend/vendor/
+*.exe
+*.test
+coverage.out
+
+# Misc
+*.pem
+*.swp
+*.swo
